@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+upstream/
+checkpoints/
+monitor/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.pkl
+*.npz
+*.env
+.env
