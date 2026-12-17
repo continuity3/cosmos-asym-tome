@@ -1,4 +1,12 @@
-# Cosmos Policy × Asym-ToMe
+# ATM-Refresh 与 Asym-ToMe
+
+## ATM-Refresh · RoboCasa
+
+[**复现指南与运行命令**](atm_refresh/README.md) · [Cosmos Policy](atm_refresh/cosmos/policy_refresh.py) · [OpenWAM GR1](atm_refresh/wam/selector.py) · [单元测试](tests/test_atm_refresh.py)
+
+使用动作注意力选出需要刷新的视觉位置。动作行每步重算，其余未来视觉行按各层自注意力、交叉注意力和 MLP 的真实历史分别外推。两套模型均提供 Vanilla 配对、断点续跑、成功率汇总和独占 GPU 测速。入口为 `python3 -m atm_refresh.campaign --help`。
+
+## Cosmos Policy × Asym-ToMe · LIBERO
 
 可在 Linux / NVIDIA A100 上复现 Cosmos Policy 推理测速的研究代码，包含 Dense 基线、Dynamic Asym-ToMe（Ours）、Uniform 固定合并、Hard Token Drop 和 Fixed Visual Oracle（视觉槽压缩 50% / 75%）。
 

@@ -13,3 +13,11 @@ monitor/
 *.npz
 *.env
 .env
+
+# ATM-Refresh local evaluations, simulator outputs and GPU reservation
+/runs/
+.gpu.lock
+*.npy
+*.log
+*.jsonl
+.ruff_cache/
